@@ -1,0 +1,14 @@
+{
+  "name": "ticimax-cok-satanlar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ticimax web servisinden son 30 günün çok satanlarını hesaplayıp JSON üretir.",
+  "main": "guncelle.js",
+  "scripts": {
+    "guncelle": "node guncelle.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "soap": "^1.1.0"
+  }
+}
