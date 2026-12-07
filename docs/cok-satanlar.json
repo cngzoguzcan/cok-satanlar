@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T22:38:41.678Z",
+  "guncelleme": "2026-12-07T13:45:46.457Z",
   "gun": 30,
   "urunler": [
     {
@@ -31,18 +31,18 @@
       "eski": "₺1.590,00"
     },
     {
-      "ad": "Noir Premium Ceket",
-      "link": "/noir-premium-ceket",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/noir-premium-ceket-ece8d9.jpeg",
-      "fiyat": "₺1.401,39",
-      "eski": "₺2.399,99"
-    },
-    {
       "ad": "Geniş Paça Baggy Eşofman Altı Siyah",
       "link": "/genis-paca-baggy-esofman-alti-siyah",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/genis-paca-baggy-esofman-alti-siyah-19c-4c.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.599,99"
+    },
+    {
+      "ad": "Nakış Detaylı Jean Antrasit",
+      "link": "/nakis-detayli-jean-antrasit",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/nakis-detayli-jean-antrasit-b9-8c2.png",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.649,99"
     }
   ]
 }
