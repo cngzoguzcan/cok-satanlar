@@ -1,18 +1,18 @@
 {
-  "guncelleme": "2026-12-07T13:45:46.457Z",
+  "guncelleme": "2026-12-08T14:38:49.617Z",
   "gun": 30,
   "urunler": [
-    {
-      "ad": "Cep Detaylı Gabardi Pantolon Bej",
-      "link": "/cep-detayli-gabardi-pantolon-bej",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-bej-28f-42.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.590,00"
-    },
     {
       "ad": "Cep Detaylı Gabardi Pantolon Haki",
       "link": "/cep-detayli-gabardi-pantolon-haki",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-haki-0e1-4e.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.590,00"
+    },
+    {
+      "ad": "Cep Detaylı Gabardi Pantolon Bej",
+      "link": "/cep-detayli-gabardi-pantolon-bej",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-bej-28f-42.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.590,00"
     },
@@ -24,13 +24,6 @@
       "eski": "₺1.590,00"
     },
     {
-      "ad": "Cep Detaylı Gabardi Pantolon Kahve",
-      "link": "/cep-detayli-gabardi-pantolon-kahve",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-kahve-1-46ca.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.590,00"
-    },
-    {
       "ad": "Geniş Paça Baggy Eşofman Altı Siyah",
       "link": "/genis-paca-baggy-esofman-alti-siyah",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/genis-paca-baggy-esofman-alti-siyah-19c-4c.jpeg",
@@ -38,11 +31,18 @@
       "eski": "₺1.599,99"
     },
     {
-      "ad": "Nakış Detaylı Jean Antrasit",
-      "link": "/nakis-detayli-jean-antrasit",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/nakis-detayli-jean-antrasit-b9-8c2.png",
+      "ad": "Cep Detaylı Gabardi Pantolon Kahve",
+      "link": "/cep-detayli-gabardi-pantolon-kahve",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-kahve-1-46ca.jpeg",
       "fiyat": "₺1.349,99",
-      "eski": "₺1.649,99"
+      "eski": "₺1.590,00"
+    },
+    {
+      "ad": "Dikiş Detaylı Baggy Jean",
+      "link": "/dikis-detayli-baggy-jean-",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/dikis-detayli-baggy-jean--34c189.jpeg",
+      "fiyat": "₺1.369,99",
+      "eski": "₺1.549,99"
     }
   ]
 }
