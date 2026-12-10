@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T16:58:24.031Z",
+  "guncelleme": "2026-12-10T18:31:07.154Z",
   "gun": 30,
   "urunler": [
     {
@@ -24,6 +24,13 @@
       "eski": "₺1.590,00"
     },
     {
+      "ad": "\"Catch\" Arma Dokumalı Baggy Pantolon Mavi",
+      "link": "/catch-arma-dokumali-baggy-pantolon-mavi",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-arma-dokumali-baggy-pantolon-mav-f-4484.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.549,99"
+    },
+    {
       "ad": "Geniş Paça Baggy Eşofman Altı Siyah",
       "link": "/genis-paca-baggy-esofman-alti-siyah",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/genis-paca-baggy-esofman-alti-siyah-19c-4c.jpeg",
@@ -36,13 +43,6 @@
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-kahve-1-46ca.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.590,00"
-    },
-    {
-      "ad": "\"Catch\" Arma Dokumalı Baggy Pantolon Mavi",
-      "link": "/catch-arma-dokumali-baggy-pantolon-mavi",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-arma-dokumali-baggy-pantolon-mav-f-4484.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.549,99"
     }
   ]
 }
