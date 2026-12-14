@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T17:58:26.165Z",
+  "guncelleme": "2026-12-14T19:34:41.853Z",
   "gun": 30,
   "urunler": [
     {
@@ -24,13 +24,6 @@
       "eski": "₺1.549,99"
     },
     {
-      "ad": "Cep Detaylı Gabardi Pantolon Siyah",
-      "link": "/cep-detayli-gabardi-pantolon-siyah",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-siyah-4ecfe2.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.590,00"
-    },
-    {
       "ad": "Geniş Paça Baggy Eşofman Altı Siyah",
       "link": "/genis-paca-baggy-esofman-alti-siyah",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/genis-paca-baggy-esofman-alti-siyah-19c-4c.jpeg",
@@ -43,6 +36,13 @@
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-nakisli-raglan-kol-basic-t-shirt--420f-.jpeg",
       "fiyat": "₺665,66",
       "eski": "₺1.149,99"
+    },
+    {
+      "ad": "Cep Detaylı Gabardi Pantolon Siyah",
+      "link": "/cep-detayli-gabardi-pantolon-siyah",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-siyah-4ecfe2.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.590,00"
     }
   ]
 }
