@@ -1,18 +1,18 @@
 {
-  "guncelleme": "2026-12-14T19:34:41.853Z",
+  "guncelleme": "2026-12-15T23:24:12.589Z",
   "gun": 30,
   "urunler": [
-    {
-      "ad": "Cep Detaylı Gabardi Pantolon Bej",
-      "link": "/cep-detayli-gabardi-pantolon-bej",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-bej-28f-42.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.590,00"
-    },
     {
       "ad": "Cep Detaylı Gabardi Pantolon Haki",
       "link": "/cep-detayli-gabardi-pantolon-haki",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-haki-0e1-4e.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.590,00"
+    },
+    {
+      "ad": "Cep Detaylı Gabardi Pantolon Bej",
+      "link": "/cep-detayli-gabardi-pantolon-bej",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-bej-28f-42.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.590,00"
     },
@@ -31,18 +31,18 @@
       "eski": "₺1.599,99"
     },
     {
-      "ad": "Catch Nakışlı Raglan Kol Basic T-shirt Beyaz",
-      "link": "/catch-nakisli-raglan-kol-basic-t-shirt-beyaz",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-nakisli-raglan-kol-basic-t-shirt--420f-.jpeg",
-      "fiyat": "₺665,66",
-      "eski": "₺1.149,99"
-    },
-    {
       "ad": "Cep Detaylı Gabardi Pantolon Siyah",
       "link": "/cep-detayli-gabardi-pantolon-siyah",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-siyah-4ecfe2.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.590,00"
+    },
+    {
+      "ad": "Catch Nakışlı Raglan Kol Basic T-shirt Beyaz",
+      "link": "/catch-nakisli-raglan-kol-basic-t-shirt-beyaz",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-nakisli-raglan-kol-basic-t-shirt--420f-.jpeg",
+      "fiyat": "₺665,66",
+      "eski": "₺1.149,99"
     }
   ]
 }
