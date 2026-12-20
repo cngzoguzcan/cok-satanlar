@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T09:23:38.942Z",
+  "guncelleme": "2026-12-20T09:32:48.378Z",
   "gun": 30,
   "urunler": [
     {
@@ -17,13 +17,6 @@
       "eski": "₺1.590,00"
     },
     {
-      "ad": "Geniş Paça Baggy Eşofman Altı Siyah",
-      "link": "/genis-paca-baggy-esofman-alti-siyah",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/genis-paca-baggy-esofman-alti-siyah-19c-4c.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.599,99"
-    },
-    {
       "ad": "Cep Detaylı Gabardi Pantolon Siyah",
       "link": "/cep-detayli-gabardi-pantolon-siyah",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-siyah-4ecfe2.jpeg",
@@ -31,11 +24,18 @@
       "eski": "₺1.590,00"
     },
     {
-      "ad": "Geniş Paça Baggy Eşofman Altı Gri",
-      "link": "/genis-paca-baggy-esofman-alti-gri",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/genis-paca-baggy-esofman-alti-gri-eac2-4.jpeg",
+      "ad": "Geniş Paça Baggy Eşofman Altı Siyah",
+      "link": "/genis-paca-baggy-esofman-alti-siyah",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/genis-paca-baggy-esofman-alti-siyah-19c-4c.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.599,99"
+    },
+    {
+      "ad": "\"Catch\" Arma Dokumalı Baggy Pantolon Mavi",
+      "link": "/catch-arma-dokumali-baggy-pantolon-mavi",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-arma-dokumali-baggy-pantolon-mav-f-4484.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.549,99"
     },
     {
       "ad": "Nakış Detaylı Jean Gri",
