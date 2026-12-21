@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-20T09:32:48.378Z",
+  "guncelleme": "2026-12-21T10:49:55.328Z",
   "gun": 30,
   "urunler": [
     {
@@ -24,13 +24,6 @@
       "eski": "₺1.590,00"
     },
     {
-      "ad": "Geniş Paça Baggy Eşofman Altı Siyah",
-      "link": "/genis-paca-baggy-esofman-alti-siyah",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/genis-paca-baggy-esofman-alti-siyah-19c-4c.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.599,99"
-    },
-    {
       "ad": "\"Catch\" Arma Dokumalı Baggy Pantolon Mavi",
       "link": "/catch-arma-dokumali-baggy-pantolon-mavi",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-arma-dokumali-baggy-pantolon-mav-f-4484.jpeg",
@@ -38,11 +31,18 @@
       "eski": "₺1.549,99"
     },
     {
-      "ad": "Nakış Detaylı Jean Gri",
-      "link": "/nakis-detayli-jean-gri",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/nakis-detayli-jean-gri-36-167.jpeg",
+      "ad": "Kapak Cep Detaylı Baggy Pantolon Petrol",
+      "link": "/kapak-cep-detayli-baggy-pantolon-petrol",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/kapak-cep-detayli-baggy-pantolon-petro-787f5-.jpeg",
       "fiyat": "₺1.349,99",
-      "eski": "₺1.649,99"
+      "eski": "₺1.549,99"
+    },
+    {
+      "ad": "Selanik Kumaş Eşofman Altı Siyah",
+      "link": "/selanik-kumas-esofman-alti-siyah",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/ince-fitilli-esofman-alti-siyah-054b2c.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.599,99"
     }
   ]
 }
