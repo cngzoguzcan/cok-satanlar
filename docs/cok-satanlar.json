@@ -1,25 +1,11 @@
 {
-  "guncelleme": "2026-12-23T10:22:39.131Z",
+  "guncelleme": "2026-12-24T10:37:47.649Z",
   "gun": 30,
   "urunler": [
-    {
-      "ad": "Cep Detaylı Gabardi Pantolon Bej",
-      "link": "/cep-detayli-gabardi-pantolon-bej",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-bej-28f-42.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.590,00"
-    },
     {
       "ad": "\"Catch\" Detail Dokumalı Pileli Baggy Pantolon",
       "link": "/catch-detail-dokumali-pileli-baggy-pantolon",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-detail-dokumali-pileli-baggy-pan-84b059.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.549,99"
-    },
-    {
-      "ad": "Kapak Cep Detaylı Baggy Pantolon Petrol",
-      "link": "/kapak-cep-detayli-baggy-pantolon-petrol",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/kapak-cep-detayli-baggy-pantolon-petro-787f5-.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.549,99"
     },
@@ -31,18 +17,32 @@
       "eski": "₺1.590,00"
     },
     {
-      "ad": "\"Catch\" Arma Dokumalı Baggy Pantolon Mavi",
-      "link": "/catch-arma-dokumali-baggy-pantolon-mavi",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-arma-dokumali-baggy-pantolon-mav-f-4484.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.549,99"
-    },
-    {
       "ad": "Cep Detaylı Gabardi Pantolon Siyah",
       "link": "/cep-detayli-gabardi-pantolon-siyah",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-siyah-4ecfe2.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.590,00"
+    },
+    {
+      "ad": "Kapak Cep Detaylı Baggy Pantolon Petrol",
+      "link": "/kapak-cep-detayli-baggy-pantolon-petrol",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/kapak-cep-detayli-baggy-pantolon-petro-787f5-.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.549,99"
+    },
+    {
+      "ad": "Cep Detaylı Gabardi Pantolon Bej",
+      "link": "/cep-detayli-gabardi-pantolon-bej",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/cep-detayli-gabardi-pantolon-bej-28f-42.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.590,00"
+    },
+    {
+      "ad": "Kapak Cep Detaylı Baggy Pantolon Antrasit",
+      "link": "/kapak-cep-detayli-baggy-pantolon-antrasit",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/kapak-cep-detayli-baggy-pantolon-antra-003bed.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.549,99"
     }
   ]
 }
