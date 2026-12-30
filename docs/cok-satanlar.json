@@ -1,18 +1,11 @@
 {
-  "guncelleme": "2026-12-29T11:16:58.598Z",
+  "guncelleme": "2026-12-30T10:54:56.647Z",
   "gun": 30,
   "urunler": [
     {
       "ad": "Kapak Cep Detaylı Baggy Pantolon Petrol",
       "link": "/kapak-cep-detayli-baggy-pantolon-petrol",
       "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/kapak-cep-detayli-baggy-pantolon-petro-787f5-.jpeg",
-      "fiyat": "₺1.349,99",
-      "eski": "₺1.899,99"
-    },
-    {
-      "ad": "Kapak Cep Detaylı Baggy Pantolon Antrasit",
-      "link": "/kapak-cep-detayli-baggy-pantolon-antrasit",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/kapak-cep-detayli-baggy-pantolon-antra-003bed.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.899,99"
     },
@@ -24,9 +17,9 @@
       "eski": "₺1.899,99"
     },
     {
-      "ad": "Nakış Detaylı Jean Mavi",
-      "link": "/nakis-detayli-jean-mavi",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/nakis-detayli-jean-mavi-50-9fd.jpeg",
+      "ad": "\"Catch\" Detail Dokumalı Pileli Baggy Pantolon",
+      "link": "/catch-detail-dokumali-pileli-baggy-pantolon",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-detail-dokumali-pileli-baggy-pan-84b059.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.899,99"
     },
@@ -38,9 +31,16 @@
       "eski": "₺1.899,99"
     },
     {
-      "ad": "\"Catch\" Detail Dokumalı Pileli Baggy Pantolon",
-      "link": "/catch-detail-dokumali-pileli-baggy-pantolon",
-      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/catch-detail-dokumali-pileli-baggy-pan-84b059.jpeg",
+      "ad": "Kapak Cep Detaylı Baggy Pantolon Antrasit",
+      "link": "/kapak-cep-detayli-baggy-pantolon-antrasit",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/kapak-cep-detayli-baggy-pantolon-antra-003bed.jpeg",
+      "fiyat": "₺1.349,99",
+      "eski": "₺1.899,99"
+    },
+    {
+      "ad": "Nakış Detaylı Jean Mavi",
+      "link": "/nakis-detayli-jean-mavi",
+      "resim": "https://static.ticimax.cloud/73892/Uploads/UrunResimleri/buyuk/nakis-detayli-jean-mavi-50-9fd.jpeg",
       "fiyat": "₺1.349,99",
       "eski": "₺1.899,99"
     }
